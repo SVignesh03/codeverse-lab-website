@@ -6,6 +6,12 @@
     "description": "I founded CodeverseLab to help small vendors, influencers, and students turn their ideas into digital products. I’m passionate about using technology to create growth opportunities while supporting young talent to start their careers free from IT politics."
   },
   {
+    "name": "E.T Daniyel",
+    "role": "Co-Founder",
+    "image": "https://res.cloudinary.com/dau24dmlo/image/upload/v1795713732/Daniyel_plnavd.png",
+    "description": "I translate complex user needs into seamless digital solutions. Experienced in user stories, UAT, SQL, and cross-functional collaboration. I thrive at the intersection of business strategy and software development, ensuring teams build the right product the right way."
+  },
+  {
     "name": "Athithyan K",
     "role": "Co-Founder",
     "image": "https://res.cloudinary.com/dau24dmlo/image/upload/v1759601484/Athithyan_qtyyem.png",
@@ -15,6 +21,6 @@
     "name": "Sutharsan",
     "role": "Co-Founder",
     "image": "https://res.cloudinary.com/dau24dmlo/image/upload/v1781332595/suthan_mxojlt.png",
-    "description": "I lead the design vision at Codeverse Lab, combining creativity with strategic thinking to craft impactful digital experiences. My expertise spans UI/UX design, visual storytelling, color psychology, and brand aesthetics, ensuring every product is both visually engaging and effortless to use."
+    "description": "I lead the design vision, combining creativity with strategic thinking to craft impactful digital experiences. My expertise spans UI/UX design, visual storytelling, color psychology, and brand aesthetics, ensuring every product is both visually engaging and effortless to use."
   }
 ]

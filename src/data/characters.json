@@ -8,13 +8,20 @@
   },
   {
     "id": 2,
+    "name": "E.T. Daniyel",
+    "department": "Marketing",
+    "role": "Bussiness Analyst | Co-Founder",
+    "file": "https://res.cloudinary.com/dau24dmlo/image/upload/v1795713732/Daniyel_plnavd.png"
+  },
+  {
+    "id": 3,
     "name": "Athithyan K",
     "department": "Marketing",
     "role": "HR | Co-Founder",
     "file": "https://res.cloudinary.com/dau24dmlo/image/upload/v1759601484/Athithyan_qtyyem.png"
   },
   {
-    "id": 3,
+    "id": 4,
     "name": "Sutharsan R",
     "department": "Design",
     "role": "UI/UX Designer | Co-Founder",
