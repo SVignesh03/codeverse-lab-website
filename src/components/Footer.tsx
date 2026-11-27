@@ -145,6 +145,17 @@ const Footer = () => {
                   +91 63693 43481
                 </a>
               </div>
+              <div className="flex items-center space-x-3">
+                <Phone className="w-4 h-4 text-orange-500" />
+                <a
+                  href="tel:+919176222113"
+                  className="text-gray-400 text-sm hover:text-orange-600 transition"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  +91 91762 22113
+                </a>
+              </div>
 
               <div className="flex items-center space-x-3">
                 <svg

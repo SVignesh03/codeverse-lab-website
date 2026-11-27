@@ -179,6 +179,15 @@ export default function ContactPage() {
                     <p className="text-gray-600">+91 63693 43481</p>
                   </div>
                 </div>
+                <div className="flex items-center space-x-4">
+                  <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
+                    <Phone className="w-6 h-6 text-orange-600" />
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-gray-900">Phone</h3>
+                    <p className="text-gray-600">+91 91762 22113</p>
+                  </div>
+                </div>
 
                 <div className="flex items-center space-x-4">
                   <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
